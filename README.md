@@ -1,67 +1,74 @@
+<!-- Dinamik Üst Banner (Kapsül / Header) -->
 <div align="center">
-  <img height="150" src="https://camo.githubusercontent.com/62da68eb62b1e5f175f7d1f0191dd89a653d7908feb22d37d4a0ab07365d6791/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f4d3967624264396e6244724f5475314d71782f67697068792e676966"  />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090a0c,50:161b22,100:0d47a1&height=200&section=header&text=Galip%20Abay&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineer%20%7C%20.NET%20Developer&descAlignY=58&descSize=20" width="100%" />
 </div>
 
-###
-
+<!-- Dinamik Yazı Efekti (Typing SVG) -->
 <div align="center">
+  <a href="https://galipabay.github.io/Galip_Abay/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+scalable+.NET+%26+Web+applications;Backend+%26+API+Architecture+Enthusiast;Turning+complex+problems+into+clean+code" alt="Typing SVG" />
+  </a>
+</div>
+
+<br/>
+
+<!-- Sosyal Medya & İletişim Rozetleri -->
+<div align="center">
+  <a href="https://galipabay.github.io/Galip_Abay/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-090a0c?style=for-the-badge&logo=google-chrome&logoColor=58A6FF" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/galipabay/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=Galip Abay&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  <a href="mailto:galipabaybusiness@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=galipabay&label=Profile%20Views&color=58a6ff&style=for-the-badge" alt="Profile Views" />
 </div>
 
-###
+---
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=GAL1PA3AY.GAL1PA3AY&left_color=darkgreen&right_color=mediumturquoise&left_text=Visitors"  />
-</div>
+### 👨‍💻 About Me
 
-###
+- 🎓 **Computer Engineer** & **.NET Developer** from Hatay, Turkey.
+- ⚙️ Building scalable backend systems, **RESTful APIs**, and modern web interfaces with **C# / ASP.NET Core / React**.
+- 🚀 Check out my interactive portfolio website: **[galipabay.github.io/Galip_Abay](https://galipabay.github.io/Galip_Abay/)**
+- 📫 Reach me at: **galipabaybusiness@gmail.com**
 
-<h2 align="center">GALIP ABAY<br>Computer Engineer</h2>
+---
 
-###
-
-<p align="left">I'm  Galip Abay from Hatay/Turkey<br><br>- 🔭 I’m working as Jr. Software Developer<br>- 📚 I'm currently working on my own projects.<br>- 
-###
-
-<h3 align="left">🛠 Language and tools</h3>
-
-###
+### 🛠️ Tech Stack & Tools
 
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg" height="40" alt="dot-net logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aftereffects/aftereffects-original.svg" height="40" alt="aftereffects logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="40" alt="dotnetcore logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" height="40" alt="gitlab logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" height="40" alt="unity logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,react,ts,js,html,css,python,java,c,unity,git,github,gitlab,vscode,postgres,docker" alt="Tech Stack" />
 </div>
 
-###
+---
 
-<h3 align="left">🔥   My Stats :</h3>
+### 📊 GitHub Stats & Analytics
 
-###
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=galipabay&show_icons=true&theme=tokyo-night&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117" alt="Galip's GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=galipabay&layout=compact&langs_count=8&theme=tokyo-night&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=galipabay&theme=tokyo-night&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</div>
+
+---
+
+### 🏆 GitHub Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=galipabay&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
+</div>
+
+---
+
+<!-- Alt Dalga (Footer) -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d47a1,50:161b22,100:090a0c&height=100&section=footer" width="100%" />
+</div>
