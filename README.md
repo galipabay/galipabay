@@ -48,22 +48,22 @@
 ### 📊 GitHub Stats & Analytics
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=galipabay&show_icons=true&theme=tokyo-night&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117" alt="Galip's GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=galipabay&layout=compact&langs_count=8&theme=tokyo-night&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+  <img height="170em" src="https://github-readme-stats-fast.vercel.app/api?username=galipabay&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
+  <img height="170em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=galipabay&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=galipabay&theme=tokyo-night&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=galipabay&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </div>
 
 ---
 
-### 🏆 GitHub Trophies
+### 🏆 GitHub Trophies & Summary
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=galipabay&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy-eight.vercel.app/?username=galipabay&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
 </div>
 
 ---
